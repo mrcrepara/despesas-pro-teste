@@ -1,1 +1,1 @@
-V6.2 TESTE — publicar exclusivamente em despesas-pro-teste. Firebase mrc-finance-teste. Usar apenas dados fictícios. Não importar cópia real. Testes reais de sincronização pendentes.
+V6.3 TESTE — apenas despesas-pro-teste / mrc-finance-teste. Atualizar todos os dispositivos e fechar os restantes antes de restaurar. Restauro atómico com marcas de eliminação; exige ligação e sessão. Testes reais pendentes.
