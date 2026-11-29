@@ -1,5 +1,5 @@
 // Gestor de Despesas — funciona sem internet. Mude a versão quando atualizar os ficheiros.
-const CACHE = 'mrc-finance-teste-v653-menu-1';
+const CACHE = 'mrc-finance-teste-v654-payment-1';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './icon-maskable-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('mrc-finance-teste-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
